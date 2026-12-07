@@ -1,23 +1,27 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
+Carrd
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
 Linktree
 Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
-Rajce.net
 Rarible
 Realmeye
 Reddit
@@ -37,7 +41,10 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
