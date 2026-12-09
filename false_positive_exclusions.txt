@@ -3,19 +3,18 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+Championat
 Chatujme.cz
-Chess
 Codolio
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerRank
 Hashnode
 Houzz
 Hubski
 Instapaper
 Linktree
+NitroType
 ObservableHQ
 Odysee
 PCGamer
@@ -41,4 +40,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
