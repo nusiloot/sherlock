@@ -4,8 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -13,7 +11,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerRank
+HackenProof (Hackers)
 Hashnode
 Hubski
 Instapaper
@@ -37,6 +35,7 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
